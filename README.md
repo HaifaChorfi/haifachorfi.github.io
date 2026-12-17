@@ -4,7 +4,7 @@
 
 <!-- Typing animation -->
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=A855F7&center=true&vCenter=true&width=600&lines=Python+%7C+Kotlin+%7C+Java;Mobile+%26+Web+App+Builder;Always+learning+%2C+always+building" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=A855F7&center=true&vCenter=true&width=600&lines=Python+%7C+Kotlin+%7C+Java+%7C+Dart;Mobile+%26+Web+App+Builder;Always+learning+%2C+always+building" alt="Typing SVG" />
 </a>
 
 <br/><br/>

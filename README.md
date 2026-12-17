@@ -21,6 +21,7 @@ Développement de plateformes intelligentes
 
 ## Compétences
 Conception de front-end :Vue.js Angular JavaScript HTML5 CSS3 |
+Mobile : Natif(kotlin/Java) CrossPlatform(Flutter)
 Frameworks backend et API: Laravel Symfony Spring Boot PHP |
 Programmation et académique: C Java Kotlin Python |
 Bases de données & Outils: MySQL SQLite Git

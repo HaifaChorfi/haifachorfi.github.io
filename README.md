@@ -17,7 +17,7 @@ Institut Supérieur des Études Technologiques
 ## Activités académiques
 Enseignement universitaire |
 Encadrement des projets PFE |
-Développement de plateformes intelligentes
+Développement de plateformes web/mobile
 
 ## Compétences
 Conception de front-end :Vue.js Angular JavaScript HTML5 CSS3 |
